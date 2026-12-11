@@ -1,0 +1,28 @@
+{
+  "categories": {
+    "Animals & Public Health": 11,
+    "General / Other": 5,
+    "Housing & Buildings": 21,
+    "Parking, Vehicles & Bikes": 9,
+    "Street Lights & Signals": 8,
+    "Streets, Sidewalks & Public Space": 24,
+    "Trash & Sanitation": 15,
+    "Trees, Parks & Green Space": 12,
+    "Unknown / Not Categorized": 1
+  },
+  "types_moved": 8,
+  "rows_raw": 104583,
+  "snapshot": "2026-12-07 13:07:35",
+  "coords_missing": 91,
+  "coords_outside_boston_box": 3,
+  "knn_holdout": {
+    "tested": 3000,
+    "rule_applies_pct": 98.2,
+    "accuracy_when_rule_applies_pct": 98.88
+  },
+  "neighborhood_missing_raw": 542,
+  "neighborhood_filled": 448,
+  "neighborhood_still_unknown": 94,
+  "fact_rows": 104583,
+  "window_kpi_cases": 81270
+}

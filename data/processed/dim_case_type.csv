@@ -1,0 +1,107 @@
+case_type,category,main_department,median_target_days
+Litter & Debris,Trash & Sanitation,Public Works Department (PWD),1.0
+Illegal Parking,"Parking, Vehicles & Bikes",Boston Transportation Department (BTD),3.0
+Missed Waste Pick-up,Trash & Sanitation,Public Works Department (PWD),1.0
+Street Light Outage,Street Lights & Signals,Public Works Department (PWD),14.0
+Domestic Animal Issue,Animals & Public Health,Animal Care & Control,3.0
+Improper Trash Storage,Trash & Sanitation,Public Works Department (PWD),1.0
+Dead Animal General,Animals & Public Health,Public Works Department (PWD),1.0
+Illegal Dumping or Disposal,Trash & Sanitation,Public Works Department (PWD),1.0
+Trash Placed Out Early,Trash & Sanitation,Public Works Department (PWD),1.0
+Wild Animal Issue,Animals & Public Health,Animal Care & Control,3.0
+Sidewalk Repair,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Fallen Tree or Branches,"Trees, Parks & Green Space",Parks & Recreation,3.0
+Pruning Request,"Trees, Parks & Green Space",Parks & Recreation,3.0
+Pothole,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Overflowing Trash,Trash & Sanitation,Public Works Department (PWD),1.0
+Needle Pickup,Animals & Public Health,Boston Public Health Commission (BPHC),3.0
+Illegally Blocked Sidewalk,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Park Groundskeeping,"Trees, Parks & Green Space",Parks & Recreation,2.0
+Other,General / Other,Boston 311,1.0
+Illegal Graffiti,"Streets, Sidewalks & Public Space",City of Boston Property Management,3.0
+Utility Contractor Complaints,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Tree or Stump Removal,"Trees, Parks & Green Space",Parks & Recreation,3.0
+Broken Park Equipment,"Trees, Parks & Green Space",Parks & Recreation,2.0
+Overgrown Weeds,"Trees, Parks & Green Space",Public Works Department (PWD),1.0
+Street Light Other,Street Lights & Signals,Public Works Department (PWD),500.0
+Sticker Request,Trash & Sanitation,Public Works Department (PWD),1.0
+Construction Debris,Trash & Sanitation,Public Works Department (PWD),1.0
+Street Light Knockdown,Street Lights & Signals,Public Works Department (PWD),1.0
+Traffic Signal Request,Street Lights & Signals,Boston Transportation Department (BTD),180.0
+Abandoned Vehicles,"Parking, Vehicles & Bikes",Boston Transportation Department (BTD),3.0
+Missing / Knocked Down Sign,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),13.9
+Rat Activity,Animals & Public Health,Inspectional Services,3.0
+Planting Request,"Trees, Parks & Green Space",Parks & Recreation,3.0
+Unauthorized Signage,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+New / Modified Sign Request,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),30.0
+Parks General Request,"Trees, Parks & Green Space",Parks & Recreation,2.0
+Lost Pet,Animals & Public Health,Animal Care & Control,3.0
+Park Litter & Debris,Trash & Sanitation,Parks & Recreation,2.0
+Ballfield Issue,"Trees, Parks & Green Space",Parks & Recreation,2.0
+Student Move-In (Trash Collection),Trash & Sanitation,Public Works Department (PWD),1.0
+Unsatisfactory Living Conditions,Housing & Buildings,Inspectional Services,3.0
+Park Overflowing Trash Can,Trash & Sanitation,Parks & Recreation,3.0
+Broken Public Waste Receptacle,Trash & Sanitation,Public Works Department (PWD),1.0
+Park Light Outage,Street Lights & Signals,Parks & Recreation,1.0
+Unauthorized Vending,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+No Building Permit or Violation of Permit,Housing & Buildings,Inspectional Services,4.1
+Code Enforcement Collection,Trash & Sanitation,Public Works Department (PWD),1.0
+Install New Signal,Street Lights & Signals,Boston Transportation Department (BTD),180.0
+Request New Markings,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),3.0
+Building Maintenance Violations,Housing & Buildings,Inspectional Services,3.8
+Street Light Electrical Safety,Street Lights & Signals,Public Works Department (PWD),3.0
+Insufficient Heat,Housing & Buildings,Inspectional Services,3.0
+Crosswalk Maintenance,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),90.0
+Traffic Signal Knockdown,Street Lights & Signals,Boston Transportation Department (BTD),1.0
+Pest Infestation - Residential,Animals & Public Health,Inspectional Services,3.0
+Building Contractor Complaint,Housing & Buildings,Inspectional Services,3.0
+Park Dead Animal,Animals & Public Health,Parks & Recreation,3.0
+Illegal Yard Parking,"Parking, Vehicles & Bikes",Public Works Department (PWD),1.0
+Lane Divider,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),90.0
+Unsanitary Conditions at Establishment,Animals & Public Health,Inspectional Services,3.0
+Park Suggestions,"Trees, Parks & Green Space",Parks & Recreation,1.0
+Park Graffiti,"Streets, Sidewalks & Public Space",Parks & Recreation,3.0
+General Emergency,General / Other,Boston 311,3.0
+Road Marking Maintenance,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),90.0
+Request New Public Waste Receptacle,Trash & Sanitation,Public Works Department (PWD),3.0
+Request New Crosswalk,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),3.0
+Unsafe Structure,Housing & Buildings,Inspectional Services,3.0
+Abandoned Bicycles,"Parking, Vehicles & Bikes",Boston Transportation Department (BTD),3.0
+Locked Gates,"Trees, Parks & Green Space",Parks & Recreation,2.0
+ISD Emergency Response,Housing & Buildings,Inspectional Services,7.0
+Food Alert Unconfirmed,Animals & Public Health,Inspectional Services,3.0
+Utility Casting Repair,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Cemetery Maintenance,"Trees, Parks & Green Space",Parks & Recreation,2.0
+Missing Manhole Cover,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Dropped Personal Item,General / Other,Public Works Department (PWD),1.0
+Fences/Guardrails/Bollards,"Streets, Sidewalks & Public Space",Public Works Department (PWD),3.0
+Parking Meter Repairs,"Parking, Vehicles & Bikes",Boston Transportation Department (BTD),1.0
+"Unsatisfactory Utilities - (Electrical, Plumbing) - Residential",Housing & Buildings,Inspectional Services,4.0
+Bicycle Racks / Bicycle Parking,"Parking, Vehicles & Bikes",Boston Transportation Department (BTD),3.0
+ISD Other,Housing & Buildings,Inspectional Services,3.0
+Adjoining Property Construction,Housing & Buildings,Inspectional Services,3.0
+Damaged/Faded Sign,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),3.0
+Municipal Lots,"Parking, Vehicles & Bikes",Public Works Department (PWD),1.0
+Bluebikes,"Parking, Vehicles & Bikes",Boston Transportation Department (BTD),3.0
+Illegal Use and Occupancy of Property,Housing & Buildings,Inspectional Services,3.0
+Displacement Emergency,Housing & Buildings,Neighborhood Services,1.0
+"No Utilities (Electrical, Gas, Water)",Housing & Buildings,Inspectional Services,3.0
+Exterior Complaint - Residential,Housing & Buildings,Inspectional Services,3.0
+Illegal Work at a Legal Auto Body Shop,Housing & Buildings,Inspectional Services,3.0
+Knocked Down Sign,"Streets, Sidewalks & Public Space",Boston Transportation Department (BTD),3.0
+Illegal Rooming House,Housing & Buildings,Inspectional Services,3.2
+Sewage/Septic Back-Up,Housing & Buildings,Inspectional Services,5.0
+Overflowing or Un-kept Dumpster,Trash & Sanitation,Inspectional Services,3.0
+Short Term Rental,Housing & Buildings,Inspectional Services,3.9
+OPC Public Inquiry,General / Other,Boston Transportation Department (BTD),4.1
+PWD General,General / Other,Public Works Department (PWD),1.0
+Cross Metering,Housing & Buildings,Inspectional Services,3.2
+Bridge Maintenance,"Streets, Sidewalks & Public Space",Public Works Department (PWD),3.0
+Moving Permits,"Parking, Vehicles & Bikes",Boston Transportation Department (BTD),2.9
+Smoke / Carbon Monoxide Detector,Housing & Buildings,Inspectional Services,3.0
+Overcrowding,Housing & Buildings,Inspectional Services,3.0
+Fire or Flood in Food Establishment,Animals & Public Health,Inspectional Services,2.0
+Emergency Responder Snow Plowing,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+News Boxes,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Snow Plowing,"Streets, Sidewalks & Public Space",Public Works Department (PWD),1.0
+Unknown,Unknown / Not Categorized,Unassigned,

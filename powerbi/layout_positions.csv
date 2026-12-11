@@ -1,0 +1,67 @@
+page,area,x,y,width,height,visual,fields
+Overview,KPI card: Cases opened,36,168,170,50,"Card (new) or Card, category label off",Cases
+Overview,KPI card: Closed on time,242,168,170,50,"Card (new) or Card, category label off",% Closed On Time
+Overview,KPI card: Median days to close,448,168,170,50,"Card (new) or Card, category label off",Median Days to Close
+Overview,KPI card: 90th pct days,654,168,170,50,"Card (new) or Card, category label off",P90 Days to Close
+Overview,KPI card: Still open,860,168,170,50,"Card (new) or Card, category label off",Open Cases
+Overview,KPI card: Open past target,1066,168,170,50,"Card (new) or Card, category label off",Open Past Target
+Overview,Monthly combo chart,36,312,736,372,Line and clustered column chart,X: dim_date[month]; columns: Cases; line: % Closed On Time
+Overview,Category bars,812,312,432,372,Clustered bar chart,Y: category; X: % Closed On Time; sort descending
+Overview,Slicer: Category,110,92,214,34,Slicer (Dropdown),Category
+Overview,Slicer: Department,338,92,214,34,Slicer (Dropdown),Department
+Overview,Slicer: Neighborhood,566,92,214,34,Slicer (Dropdown),Neighborhood
+Overview,Slicer: Channel,794,92,214,34,Slicer (Dropdown),Channel
+Overview,Slicer: Month opened,1022,92,214,34,Slicer (Dropdown),Month opened
+Overview,Nav button: About the Data,1159,26,97,26,"Button (Blank), action: Page navigation, fill off",Destination: About the Data
+Overview,Nav button: Location,1083,26,67,26,"Button (Blank), action: Page navigation, fill off",Destination: Location
+Overview,Nav button: Resolution,999,26,76,26,"Button (Blank), action: Page navigation, fill off",Destination: Resolution
+Overview,Nav button: Backlog & Aging,887,26,104,26,"Button (Blank), action: Page navigation, fill off",Destination: Backlog & Aging
+Overview,Nav button: Overview,808,26,71,26,"Button (Blank), action: Page navigation, fill off",Destination: Overview
+Backlog & Aging,KPI card: Open cases,36,168,278,50,Card,Open Cases
+Backlog & Aging,KPI card: Open past target,346,168,278,50,Card,Open Past Target
+Backlog & Aging,KPI card: Share past target,656,168,278,50,Card,% Open Past Target
+Backlog & Aging,KPI card: Median days past target,966,168,278,50,Card,Median Days Past Target
+Backlog & Aging,Aging columns,36,312,576,372,Clustered column chart,X: age_bucket; Y: Open Cases; 30+ days in coral
+Backlog & Aging,Backlog table,652,312,592,372,Table (Top N = 10),"case_type, Open Past Target, Median Days Past Target; data bars on Open Past Target"
+Backlog & Aging,Slicer: Category,110,92,214,34,Slicer (Dropdown),Category
+Backlog & Aging,Slicer: Department,338,92,214,34,Slicer (Dropdown),Department
+Backlog & Aging,Slicer: Neighborhood,566,92,214,34,Slicer (Dropdown),Neighborhood
+Backlog & Aging,Slicer: Channel,794,92,214,34,Slicer (Dropdown),Channel
+Backlog & Aging,Slicer: Month opened,1022,92,214,34,Slicer (Dropdown),Month opened
+Backlog & Aging,Nav button: About the Data,1159,26,97,26,"Button (Blank), action: Page navigation, fill off",Destination: About the Data
+Backlog & Aging,Nav button: Location,1083,26,67,26,"Button (Blank), action: Page navigation, fill off",Destination: Location
+Backlog & Aging,Nav button: Resolution,999,26,76,26,"Button (Blank), action: Page navigation, fill off",Destination: Resolution
+Backlog & Aging,Nav button: Backlog & Aging,887,26,104,26,"Button (Blank), action: Page navigation, fill off",Destination: Backlog & Aging
+Backlog & Aging,Nav button: Overview,808,26,71,26,"Button (Blank), action: Page navigation, fill off",Destination: Overview
+Resolution,Category bars,36,196,592,488,Clustered bar chart,"Y: category; X: % Closed On Time; tooltip: Closed Cases, Median Days to Close"
+Resolution,Category table,668,196,576,206,Table,"category, Cases, % Closed On Time, Median Days to Close, Open Past Target; conditional color on % on time"
+Resolution,Department table,668,478,576,206,Table,"department_short, Cases, % Closed On Time, Median Days to Close, Open Past Target"
+Resolution,Slicer: Category,110,92,214,34,Slicer (Dropdown),Category
+Resolution,Slicer: Department,338,92,214,34,Slicer (Dropdown),Department
+Resolution,Slicer: Neighborhood,566,92,214,34,Slicer (Dropdown),Neighborhood
+Resolution,Slicer: Channel,794,92,214,34,Slicer (Dropdown),Channel
+Resolution,Slicer: Month opened,1022,92,214,34,Slicer (Dropdown),Month opened
+Resolution,Nav button: About the Data,1159,26,97,26,"Button (Blank), action: Page navigation, fill off",Destination: About the Data
+Resolution,Nav button: Location,1083,26,67,26,"Button (Blank), action: Page navigation, fill off",Destination: Location
+Resolution,Nav button: Resolution,999,26,76,26,"Button (Blank), action: Page navigation, fill off",Destination: Resolution
+Resolution,Nav button: Backlog & Aging,887,26,104,26,"Button (Blank), action: Page navigation, fill off",Destination: Backlog & Aging
+Resolution,Nav button: Overview,808,26,71,26,"Button (Blank), action: Page navigation, fill off",Destination: Overview
+Location,Map,36,196,736,488,Azure Map or Map (dark style),"Latitude, Longitude; size: Open Past Target; filter coords_valid = True"
+Location,Neighborhood bars,812,196,432,488,Clustered bar chart,Y: neighborhood; X: % Closed On Time; filter Closed Cases >= 200
+Location,Slicer: Category,110,92,214,34,Slicer (Dropdown),Category
+Location,Slicer: Department,338,92,214,34,Slicer (Dropdown),Department
+Location,Slicer: Neighborhood,566,92,214,34,Slicer (Dropdown),Neighborhood
+Location,Slicer: Channel,794,92,214,34,Slicer (Dropdown),Channel
+Location,Slicer: Month opened,1022,92,214,34,Slicer (Dropdown),Month opened
+Location,Nav button: About the Data,1159,26,97,26,"Button (Blank), action: Page navigation, fill off",Destination: About the Data
+Location,Nav button: Location,1083,26,67,26,"Button (Blank), action: Page navigation, fill off",Destination: Location
+Location,Nav button: Resolution,999,26,76,26,"Button (Blank), action: Page navigation, fill off",Destination: Resolution
+Location,Nav button: Backlog & Aging,887,26,104,26,"Button (Blank), action: Page navigation, fill off",Destination: Backlog & Aging
+Location,Nav button: Overview,808,26,71,26,"Button (Blank), action: Page navigation, fill off",Destination: Overview
+About the Data,Validation matrix,36,196,576,200,Matrix,"Rows: status; values: Cases, City Flag Match %"
+About the Data,Definitions text box,656,196,584,488,Text box,Paste the definitions from DATA_DICTIONARY_AND_DECISIONS.md
+About the Data,Nav button: About the Data,1159,26,97,26,"Button (Blank), action: Page navigation, fill off",Destination: About the Data
+About the Data,Nav button: Location,1083,26,67,26,"Button (Blank), action: Page navigation, fill off",Destination: Location
+About the Data,Nav button: Resolution,999,26,76,26,"Button (Blank), action: Page navigation, fill off",Destination: Resolution
+About the Data,Nav button: Backlog & Aging,887,26,104,26,"Button (Blank), action: Page navigation, fill off",Destination: Backlog & Aging
+About the Data,Nav button: Overview,808,26,71,26,"Button (Blank), action: Page navigation, fill off",Destination: Overview
