@@ -2,19 +2,9 @@
 
 All measures live in a `_Measures` table. Every measure leaves out the 90 rows with no target date or a system status (`in_kpi = FALSE`).
 
-## Calculated column (fact_cases)
+## Helper columns
 
-```dax
-Days Past Target =
-VAR Snapshot = DATE(2026, 12, 7) + TIME(13, 7, 35)
-RETURN
-    IF (
-        fact_cases[status] = "Open" && fact_cases[is_overdue] = 1,
-        ROUND ( ( Snapshot - fact_cases[target_close_date] ) * 1.0, 1 )
-    )
-```
-
-The snapshot is fixed at the moment the data was extracted. `NOW()` would make the numbers drift every day.
+`days_past_target`, `age_sort` and `map_cell` are calculated in Python (`src/06_make_powerbi_workbook.py`) before loading. Days past target uses a fixed snapshot, Dec 7, 2026, 1:07:35 p.m., the moment the data was extracted. Using `NOW()` would make the numbers drift every day.
 
 ## Counts
 
@@ -59,10 +49,61 @@ CALCULATE (
 
 Median Days Past Target =
 CALCULATE (
-    MEDIAN ( fact_cases[Days Past Target] ),
+    MEDIAN ( fact_cases[days_past_target] ),
     fact_cases[in_kpi] = TRUE ()
 )
 ```
+
+## Card text
+
+The card visual in the Power BI service abbreviates large numbers ("81.27K"), so the three large cards use text versions:
+
+```dax
+Cases Text = FORMAT ( [Cases], "#,0" )
+Open Cases Text = FORMAT ( [Open Cases], "#,0" )
+Open Past Target Text = FORMAT ( [Open Past Target], "#,0" )
+```
+
+## Backlog table (top 10)
+
+```dax
+Backlog Rank =
+IF ( [Open Past Target] > 0, RANKX ( ALLSELECTED ( dim_case_type[case_type] ), [Open Past Target], , DESC, SKIP ) )
+
+Open Past Target (Top 10) =
+VAR r = [Backlog Rank]
+RETURN IF ( NOT ISBLANK ( r ) && r <= 10, [Open Past Target] )
+
+Median Days Past Target (Top 10) =
+VAR r = [Backlog Rank]
+RETURN IF ( NOT ISBLANK ( r ) && r <= 10, [Median Days Past Target] )
+```
+
+The top 10 follows the filters, so picking a neighborhood shows that neighborhood's 10 most overdue case types.
+
+## Neighborhood ranking
+
+```dax
+Neighborhood On Time =
+VAR n = SELECTEDVALUE ( dim_neighborhood[neighborhood] )
+RETURN IF ( [Closed Cases] >= 200 && n <> "Unknown / Outside Boston", [% Closed On Time] )
+```
+
+## Backlog map
+
+A scatter chart with `map_cell` as the details, longitude on X and latitude on Y, sized by `Open Past Target`:
+
+```dax
+Map Latitude =
+IF ( NOT ISBLANK ( SELECTEDVALUE ( fact_cases[map_cell] ) ) && [Open Past Target] > 0, AVERAGE ( fact_cases[latitude] ) )
+
+Map Longitude =
+IF ( NOT ISBLANK ( SELECTEDVALUE ( fact_cases[map_cell] ) ) && [Open Past Target] > 0, AVERAGE ( fact_cases[longitude] ) )
+```
+
+## Bar colors
+
+The bars use conditional formatting rules on the rate itself: 85% and up teal (`#2DD4BF`), 70–85% amber (`#FBBF24`), below 70% coral (`#F87171`). The aging chart colors the 30+ days column coral with a rule on `age_sort`.
 
 ## Validation (About page)
 

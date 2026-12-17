@@ -26,6 +26,7 @@ Output of `src/04_build_dataset.py`. These are the files the Power BI report loa
 | `dim_department.csv` | 16 departments with short names |
 | `dim_neighborhood.csv` | 27 neighborhoods |
 | `dim_date.csv` | Calendar from 2025-08-01 to 2027-12-31 |
+| `Boston311_data.xlsx` | All six tables in one Excel workbook, with three helper columns. This is the file the Power BI report loads (made by `src/06_make_powerbi_workbook.py`). |
 | `complaint_type_list.csv` | The reviewed complaint-type list: every case type, its category, volume, main department and review notes |
 | `reference_kpis.xlsx` | The expected numbers, used to check that Power BI matches Python |
 | `build_log.json` | Row counts and checks from the last build |
